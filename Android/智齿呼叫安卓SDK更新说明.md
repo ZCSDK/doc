@@ -1,9 +1,25 @@
-最新版本 3.2.5
+最新版本 4.1.1
 
 
-源码下载链接：[Android_Call_Sdk_3.2.5](https://img.sobot.com/mobile/callsdk/Android_Call_Sdk_3.2.5.zip)
+源码下载链接：[Android_Call_Sdk_4.1.1](https://img.sobot.com/mobile/callsdk/Android_Call_Sdk_4.1.1.zip)
 
-依赖：api 'com.sobot.call:sobotcall_x:3.2.5'
+依赖：api 'com.sobot.call:sobotcall_x:4.1.1'
+
+
+### 4.1.1 版本更新说明（2026-12-24）
+
+【新增】客户信息添加分类
+
+### 4.0.0 版本更新说明（2026-11-06）
+
+【优化】适配Android 16
+
+【优化】切换账号、切换APP、强制下线等场景的通话问题
+
+【优化】断网重连逻辑
+
+【优化】权限优化，新增权限 POST_NOTIFICATIONS、FOREGROUND_SERVICE_SPECIAL_USE，移除 FOREGROUND_SERVICE_PHONE_CALL
+
 
 ### 3.2.3 版本更新说明（2026-07-14）
 
