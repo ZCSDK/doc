@@ -1,9 +1,13 @@
-最新版本 4.1.1
+最新版本 4.1.2
 
 
-源码下载链接：[Android_Call_Sdk_4.1.1](https://img.sobot.com/mobile/callsdk/Android_Call_Sdk_4.1.1.zip)
+源码下载链接：[Android_Call_Sdk_4.1.2](https://img.sobot.com/mobile/callsdk/Android_Call_Sdk_4.1.2.zip)
 
-依赖：api 'com.sobot.call:sobotcall_x:4.1.1'
+依赖：api 'com.sobot.call:sobotcall_x:4.1.2'
+
+### 4.1.2 版本更新说明（2026-12-28）
+
+【优化】去掉无用权限
 
 
 ### 4.1.1 版本更新说明（2026-12-24）
